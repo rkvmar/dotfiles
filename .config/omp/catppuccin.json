@@ -41,11 +41,6 @@
         {
           "background": "p:pink",
           "foreground": "p:base",
-          "options": {
-            "folder_icon": "..\ue5fe..",
-            "home_icon": "~",
-            "style": "agnoster_short"
-          },
           "powerline_symbol": "\ue0b0",
           "style": "powerline",
           "template": " {{ .Path }}",

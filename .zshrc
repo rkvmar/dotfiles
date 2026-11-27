@@ -79,3 +79,10 @@ export TODO_FILE="$TODO_DIR/todo.txt"
 export DONE_FILE="$TODO_DIR/done.txt"
 
 . "$HOME/.local/bin/env"
+
+# >>> railway initialize >>>
+source "$HOME/.railway/env"
+# <<< railway initialize <<<
+
+# Unity CLI
+. "/Users/ravi/.unity/env"
